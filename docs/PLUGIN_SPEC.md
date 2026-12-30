@@ -30,3 +30,10 @@
 
 ## theme 插件接口
 - 纯数据：颜色、阅读背景、字体、行距，无代码执行
+
+## JS 书源兼容模式（用户 2026-12-30 定）
+除自有插件协议外，兼容 Legado/Z阅读 JS 书源格式：导入书源 JSON，
+宿主用 Rhino 执行其规则（searchUrl/ruleSearch/ruleBookInfo/ruleToc/ruleContent，
+含 @js: 与 <js> 片段、java.* 桥接子集），发现页与自有搜书插件并列可选。
+先支持常用子集：GET/POST 搜索、CSS/XPath/JSONPath 规则、目录与正文抓取；
+冷门 API 逐步补。书源文件不内置，用户自行导入。
