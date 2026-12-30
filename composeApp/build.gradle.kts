@@ -5,6 +5,7 @@ plugins {
     id("org.jetbrains.compose")
 }
 kotlin {
+    applyDefaultHierarchyTemplate()
     androidTarget { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
     iosArm64(); iosSimulatorArm64()
     jvm("desktop")
