@@ -14,7 +14,7 @@ kotlin {
             implementation(compose.material3); implementation(compose.ui)
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
             implementation("io.ktor:ktor-client-core:3.0.2")
-            implementation("io.github.kyant0:backdrop:1.0.0") // 真玻璃光效：折射/色散/高光
+            implementation("io.github.kyant0:backdrop:1.0.6") // 真玻璃光效：折射/色散/高光
         }
         androidMain.dependencies {
             implementation("androidx.activity:activity-compose:1.9.3")
