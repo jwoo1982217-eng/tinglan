@@ -1,3 +1,4 @@
+import java.util.Base64
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.multiplatform")
@@ -41,7 +42,7 @@ android {
             val b64 = file("debug.keystore.b64")
             if (b64.exists()) {
                 val ks = file("debug.keystore")
-                ks.writeBytes(java.util.Base64.getDecoder().decode(b64.readText().trim()))
+                ks.writeBytes(Base64.getDecoder().decode(b64.readText().trim()))
                 storeFile = ks; storePassword = "tinglan"; keyAlias = "tinglan"; keyPassword = "tinglan"
             }
         }
