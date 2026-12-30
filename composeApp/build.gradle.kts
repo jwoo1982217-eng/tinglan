@@ -16,12 +16,15 @@ kotlin {
             implementation("io.ktor:ktor-client-core:3.0.2")
             implementation("io.github.kyant0:backdrop:1.0.6") // 真玻璃光效：折射/色散/高光
         }
+        val androidMain by getting
         androidMain.dependencies {
             implementation("androidx.activity:activity-compose:1.9.3")
             implementation("io.ktor:ktor-client-okhttp:3.0.2")
             implementation("org.mozilla:rhino:1.7.15") // 插件 JS 沙箱（安卓）
         }
+        val iosMain by getting
         iosMain.dependencies { implementation("io.ktor:ktor-client-darwin:3.0.2") }
+        val desktopMain by getting
         desktopMain.dependencies {
             implementation(compose.desktop.currentOs)
             implementation("io.ktor:ktor-client-okhttp:3.0.2")
