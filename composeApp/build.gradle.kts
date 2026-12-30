@@ -37,7 +37,7 @@ kotlin {
 android {
     namespace = "app.tinglan"; compileSdk = 36
     signingConfigs {
-        getByName("debug") {
+        named("debug") {
             val b64 = file("debug.keystore.b64")
             if (b64.exists()) {
                 val ks = file("debug.keystore")
