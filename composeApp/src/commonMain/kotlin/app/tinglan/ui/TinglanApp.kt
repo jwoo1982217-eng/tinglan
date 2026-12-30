@@ -12,13 +12,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 private val Paper = Color(0xFFF4EFE4)
-private val Ink = Color(0xFF2C2620)
+private val InkMain = Color(0xFF2C2620)
 private val Accent = Color(0xFF315C4D)
 
 @Composable
 fun TinglanApp() {
     var tab by remember { mutableStateOf(0) }
-    MaterialTheme(colorScheme = lightColorScheme(primary = Accent, background = Paper, onBackground = Ink)) {
+    MaterialTheme(colorScheme = lightColorScheme(primary = Accent, background = Paper, onBackground = InkMain)) {
         Scaffold(
             containerColor = Paper,
             bottomBar = {
@@ -45,7 +45,7 @@ fun TinglanApp() {
 @Composable
 private fun BookshelfScreen() {
     Column(Modifier.padding(20.dp)) {
-        Text("书架", fontSize = 26.sp, fontWeight = FontWeight.Bold, color = Ink)
+        Text("书架", fontSize = 26.sp, fontWeight = FontWeight.Bold, color = InkMain)
         Text("继续上次的阅读", fontSize = 13.sp, color = Color.Gray)
         Spacer(Modifier.height(16.dp))
         Card(shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = Color.White)) {
@@ -60,7 +60,7 @@ private fun BookshelfScreen() {
 @Composable
 private fun Placeholder(title: String, sub: String) {
     Column(Modifier.padding(20.dp)) {
-        Text(title, fontSize = 26.sp, fontWeight = FontWeight.Bold, color = Ink)
+        Text(title, fontSize = 26.sp, fontWeight = FontWeight.Bold, color = InkMain)
         Text(sub, fontSize = 13.sp, color = Color.Gray)
     }
 }
