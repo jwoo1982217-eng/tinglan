@@ -36,6 +36,16 @@ kotlin {
 }
 android {
     namespace = "app.tinglan"; compileSdk = 36
+    signingConfigs {
+        getByName("debug") {
+            val b64 = file("debug.keystore.b64")
+            if (b64.exists()) {
+                val ks = file("debug.keystore")
+                ks.writeBytes(java.util.Base64.getDecoder().decode(b64.readText().trim()))
+                storeFile = ks; storePassword = "tinglan"; keyAlias = "tinglan"; keyPassword = "tinglan"
+            }
+        }
+    }
     defaultConfig { applicationId = "app.tinglan"; minSdk = 26; targetSdk = 36; versionCode = 1; versionName = "0.1.0" }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
