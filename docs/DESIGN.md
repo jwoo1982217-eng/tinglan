@@ -30,3 +30,5 @@
 - 效果图：assets/themes/ 书架效果图，用户确认「是个味儿了」
 - 真玻璃光效（用户 2026-12-30 定）：斜向高光带 + 顶部边缘折射光线 + 金边渐变受光，光源位置可接陀螺仪做动态光效
 - 玻璃引擎：Kyant0/AndroidLiquidGlass（Backdrop，Compose Multiplatform，5369 stars），真折射+色散+高光，三端一致；金边与排版自研
+- 模块化：commonMain 下 core/plugin/reader/tts/search/ui 分包，单文件超约300行拆分，禁止巨型kt（用户 2026-12-30 定）
+- 导航：悬浮玻璃胶囊，可拖动水滴切换，拖动拉伸粘度+松手duang回弹，字不放大不模糊，水滴边缘光感（用户 2026-12-30 定）
