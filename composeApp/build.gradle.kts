@@ -15,7 +15,6 @@ kotlin {
             implementation(compose.material3); implementation(compose.ui)
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
             implementation("io.ktor:ktor-client-core:3.0.2")
-            implementation("io.github.kyant0:backdrop:1.0.6")
             implementation("org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose:2.8.4")
             implementation("org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose:2.8.4")
         }
