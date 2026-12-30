@@ -39,3 +39,4 @@ android {
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
 compose.desktop { application { mainClass = "app.tinglan.MainKt" } }
+configurations.all { resolutionStrategy { force("org.jetbrains.kotlin:kotlin-stdlib:2.0.21") } }
